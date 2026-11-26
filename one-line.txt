@@ -1,0 +1,1 @@
+v4.0.2: fixed a bug where the bladder's low-battery alert only fired after the user had already left the house.
